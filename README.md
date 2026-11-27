@@ -27,11 +27,17 @@ Em municípios como Canoas, o encaminhamento formal de manifestações ocorre po
 Este repositório representa a retomada e modernização de um **projeto escolar original**. O código inicial foi revisado e refatorado com **desenvolvimento assistido por IA**, aplicando práticas atuais de engenharia front-end para viabilizar a publicação em ambiente real na Netlify.
 
 | Critério | Versão Escolar (Original) | Versão Atual (Refatorada) |
+
 | **Envio de dados** | Submissão HTML padrão com redirecionamento para caminho local (`file:///...`) | Requisição assíncrona via `Fetch API` compatível com hospedagem em nuvem |
+
 | **Confirmação** | Dependente de arquivo estático externo inacessível após o deploy | Tela de confirmação renderizada dinamicamente na própria página |
+
 | **Controle de envios** | Sem restrição contra cliques repetidos ou envios em sequência | Cooldown de 3 minutos por navegador persistido via `localStorage` |
+
 | **Feedback visual** | Ausência de indicação de carregamento durante o envio | Atraso visual controlado e bloqueio temporário do botão de submissão |
+
 | **Privacidade do destino** | Endereço de e-mail exposto diretamente no HTML | Integração com FormSubmit utilizando identificador tokenizado |
+
 | **Semântica e layout** | Atributos duplicados e script desconectado do documento | Estrutura padronizada (`index.html`, `style.css`, `index.js`) e responsiva |
 
 ---
@@ -55,6 +61,8 @@ O projeto foi mantido propositalmente sem frameworks pesados para garantir carre
 ├── index.js        # Lógica de envio assíncrono, delay visual e controle de cooldown
 └── LICENSE         # Licença MIT```
 
+---
+
 ## Execução local
 
 ```Bash
@@ -64,15 +72,15 @@ cd canoasreporta
 Abra o arquivo index.html no navegador ou utilize um servidor local (como a extensão Live Server no VS Code).
 ```
 
-Referências
+# Referências
 Cetic.br / NIC.br. Pesquisa sobre o Uso das Tecnologias de Informação e Comunicação no Setor Público Brasileiro — TIC Governo Eletrônico 2023.
 
 Banco Interamericano de Desenvolvimento (BID). Transformação digital dos governos brasileiros: Satisfação dos cidadãos com os serviços públicos digitais (2021).
 
-Aviso institucional
+# Aviso institucional
 Este projeto possui caráter estritamente educacional e de portfólio, não mantendo vínculo oficial com a Prefeitura de Canoas ou com órgãos públicos municipais.
 
-Autor
+# Autor
 Kauã Aurélio
 
 LinkedIn: linkedin.com/in/kauaaurelio
