@@ -2,7 +2,7 @@
 
 Aplicação web desenvolvida para reduzir o atrito no registro de problemas de infraestrutura urbana — como buracos em vias, falhas de iluminação pública e descarte irregular — conectando o relato do morador a uma interface direta e sem exigência de cadastro prévio.
 
-**Aplicação em produção:** [canoasreportav3.netlify.app](https://canoasreportav3.netlify.app/)
+**Aplicação em produção:** [canoasreportav2.netlify.app](https://canoasreportav2.netlify.app/)
 
 **Projeto Inicial (escolar):** [canoasreporta.netlify.app/](https://canoasreporta.netlify.app/)
 
