@@ -5,6 +5,7 @@ Aplicação web desenvolvida para reduzir o atrito no registro de problemas de i
 **Aplicação em produção:** [canoasreportav3.netlify.app](https://canoasreportav3.netlify.app/)
 
 **Projeto Inicial (escolar):** [canoasreporta.netlify.app/](https://canoasreporta.netlify.app/)
+
 **Repositório Projeto Inicial:** [github.com/kauaaurelio/canoasreporta](https://github.com/kauaaurelio/canoasreporta)
 
 ---
@@ -52,16 +53,16 @@ O projeto foi mantido propositalmente sem frameworks pesados para garantir carre
 ├── index.html      # Marcação semântica do formulário e da tela de confirmação
 ├── style.css       # Estilização do layout, estados de feedback e responsividade
 ├── index.js        # Lógica de envio assíncrono, delay visual e controle de cooldown
-└── LICENSE         # Licença MIT
-
+└── LICENSE         # Licença MIT```
 
 ## Execução local
-Bash
 
+```Bash
 
 git clone [https://github.com/kauaaurelio/canoasreporta.git](https://github.com/kauaaurelio/canoasreporta.git)
 cd canoasreporta
 Abra o arquivo index.html no navegador ou utilize um servidor local (como a extensão Live Server no VS Code).
+```
 
 Referências
 Cetic.br / NIC.br. Pesquisa sobre o Uso das Tecnologias de Informação e Comunicação no Setor Público Brasileiro — TIC Governo Eletrônico 2023.
