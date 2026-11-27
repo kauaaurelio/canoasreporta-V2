@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>CanoasReporta</title>
+</head>
+<body>
+    <section class="card" id="app-container">
+        <h2>CanoasReporta</h2>
+        <p id="sub">Relate problemas urbanos na sua região</p>
+
+        <!-- Tela do Formulário -->
+        <form id="report-form" action="https://formsubmit.co/ajax/9234f5d98e4f37559cf009532e6eff83" method="POST">
+            <input type="hidden" name="_subject" value="Nova reclamação - CanoasReporta">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+
+            <label for="nome">Nome</label>
+            <input type="text" name="nome" id="nome" placeholder="Informe seu nome" autocomplete="off" required>
+
+            <label for="problema">Problema</label>
+            <input type="text" name="problema" id="problema" placeholder="Informe o problema" autocomplete="on" required>
+
+            <label for="descricao">Descrição do problema</label>
+            <textarea name="descricao" id="descricao" cols="30" rows="4" placeholder="Descreva o problema com detalhes" autocomplete="off" required></textarea>
+
+            <label for="local">Local</label>
+            <input type="text" name="local" id="local" placeholder="Informe o bairro, rua ou ponto de referência" autocomplete="on" required>
+
+            <p id="feedback-msg" class="feedback-msg" aria-live="polite"></p>
+
+            <button type="submit" id="botao">Reportar</button>
+        </form>
+
+        <!-- Tela de Obrigado (na própria página) -->
+        <div id="thank-you-view" class="thank-you-view hidden">
+            <h3 class="text">Obrigado!</h3>
+            <p class="paragrafo">Sua reclamação foi enviada com sucesso e registrada pelo CanoasReporta.</p>
+            <p id="cooldown-info" class="cooldown-info"></p>
+            <button type="button" id="btn-novo-envio" class="vlt" disabled>Aguarde para enviar outra...</button>
+        </div>
+    </section>
+
+    <script src="./index.js"></script>
+</body>
+</html>
