@@ -70,8 +70,8 @@ O projeto foi mantido propositalmente sem frameworks pesados para garantir carre
 
 git clone [https://github.com/kauaaurelio/canoasreporta.git](https://github.com/kauaaurelio/canoasreporta.git)
 cd canoasreporta
-Abra o arquivo index.html no navegador ou utilize um servidor local (como a extensão Live Server no VS Code).
 ```
+Abra o arquivo index.html no navegador ou utilize um servidor local (como a extensão Live Server no VS Code).
 
 ### Referências
 Cetic.br / NIC.br. Pesquisa sobre o Uso das Tecnologias de Informação e Comunicação no Setor Público Brasileiro — TIC Governo Eletrônico 2023.
